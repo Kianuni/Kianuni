@@ -3,9 +3,9 @@
 # Hi, I'm Kianuni 👋
 
 **Native Swift tools for iOS, iPadOS & macOS**  
-System Customization · Offline Pinyin Keyboard · Apple Intelligence Routing & Diagnostics · Sideload Security · Hardware Privacy
+System Customization · Offline Pinyin Keyboard · Anti-AI Screenshot Redaction · Apple Intelligence Routing & Diagnostics · Sideload Security · Hardware Privacy
 
-专注 **iOS / iPadOS / macOS 原生 Swift 工具** —— 覆盖系统配置、纯离线物理零联网输入法、Apple 智能零 MitM 分流与排障、锁屏美学、侧载安全审计与硬件级离线隐私。
+专注 **iOS / iPadOS / macOS 原生 Swift 工具** —— 覆盖系统配置、纯离线物理零联网输入法、防大模型还原脱敏截图、Apple 智能零 MitM 分流与排障、锁屏美学、侧载安全审计与硬件级离线隐私。
 
 <p>
   <a href="https://trendshift.io/repositories/347713" target="_blank">
@@ -39,6 +39,7 @@ System Customization · Offline Pinyin Keyboard · Apple Intelligence Routing & 
 | **[Lovox](https://lovoxapp.com/)** | 纯端侧 · 离线语音整理 | Standalone iPhone on-device offline voice dictation & intelligent cleanup powered by a dedicated 686 MB 0.6B local model (96.8% complex dictation accuracy), with Action Button & Back Tap Dynamic Island fast dictation ([Website](https://lovoxapp.com/) · [App Store](https://apps.apple.com/app/id6846698382)).<br>iPhone 独立纯端侧离线语音输入与智能文字整理，搭载专为口述重新训练的 686 MB 0.6B 端侧小模型（复杂口述准确率 96.8%），支持操作按钮与轻敲背面免跳转速记，零云端上传。 | ![iOS](https://img.shields.io/badge/iPhone-On--Device-4654E8?style=flat-square) |
 | **[AppleFlow](https://github.com/Kianuni/AppleFlow)** | 网络分流 · Apple 智能 | Zero-MitM routing rulesets & local config doctor for Apple Intelligence, PCC Photos Clean Up & Chinese Siri ([Web Workbench](https://kianuni.github.io/AppleFlow/)).<br>零 MitM 的 Apple 智能 / 相册消除 / 中文 Siri 极简分流与在线体检台。 | ![Stars](https://img.shields.io/github/stars/Kianuni/AppleFlow?style=flat-square&color=F59E0B&label=) |
 | **[AppleLens](https://github.com/Kianuni/AppleLens)** | macOS 观测 · 真机排障 | Zero-MitM, read-only macOS MenuBar & Workbench for USB iPhone logs, routing probes & PCC transparency reports.<br>纯只读 macOS 菜单栏与工作台，一键排查 Apple 智能与 Siri 真机日志。 | ![Stars](https://img.shields.io/github/stars/Kianuni/AppleLens?style=flat-square&color=F59E0B&label=) |
+| **[Cutlo](https://github.com/Kianuni/Cutlo)** | macOS 截图 · 防 AI 脱敏 | Minimal (`~1.6 MB`), zero-network sandboxed macOS screenshot tool with on-device sensitive-text auto-redaction & physical zero-information (`I=0`) CSPRNG anti-AI mosaic.<br>极简物理零联网 macOS 截图工具，支持端侧离线识别中英敏感信息与内部像素物理清零防大模型还原打码。 | ![Stars](https://img.shields.io/github/stars/Kianuni/Cutlo?style=flat-square&color=F59E0B&label=) |
 | **[Camlo](https://github.com/Kianuni/Camlo)** | 锁屏美学 · 动态壁纸 | 1-tap dynamic, slide-to-unlock morph & 3D depth Lock Screen wallpapers with 76 curated themes (iOS & iPhone Duo).<br>免电脑一键直写上滑变身、裸眼 3D 与动态锁屏，内置 76 套大师壁纸图鉴。 | ![Stars](https://img.shields.io/github/stars/Kianuni/Camlo?style=flat-square&color=F59E0B&label=) |
 | **[WQGuard](https://github.com/Kianuni/WQGuard)** | 侧载安全 · CVE 防护 | 100% read-only Swift IPA static Mach-O/CSBlob auditor, sandbox escape detector & 5-client Brotli CVE shields.<br>零依赖只读侧载 IPA 验毒审计引擎 + 五大代理端防 `CVE-2026-111497` 护盾。 | ![Stars](https://img.shields.io/github/stars/Kianuni/WQGuard?style=flat-square&color=F59E0B&label=) |
 | **[Enkard](https://github.com/Kianuni/Enkard)** | 离线隐私 · 安全芯片 | Pure offline, zero-network iPhone financial card vault hardware-bound to Apple Secure Enclave.<br>零联网代码、零云端同步、绑定 Apple Secure Enclave 安全芯片的私人卡包。 | ![Stars](https://img.shields.io/github/stars/Kianuni/Enkard?style=flat-square&color=F59E0B&label=) |
@@ -48,7 +49,7 @@ System Customization · Offline Pinyin Keyboard · Apple Intelligence Routing & 
 ### 🔗 Recommended Workflows / 推荐搭配使用
 
 - **国行 / 外版满血 Apple 智能三件套**：`Erosion-CN`（底层配置） → `AppleFlow`（零 MitM 分流与体检） → `AppleLens`（macOS 真机日志诊断）
-- **纯端侧日常输入与隐私套件**：**[Lokey](https://lokeyink.com/)**（1:1 原生手感 · 全拼一笔滑行 / 原生双行九宫格 / 四大双拼物理零联网输入法） + **[Lovox](https://lovoxapp.com/)**（iPhone 独立纯端侧离线语音输入与文字整理） + **[lokey-frost-pack](https://github.com/Kianuni/lokey-frost-pack)**（55.4 万词白霜 + 万象离线语法 `.lokeypack` 与[词库合包工坊](https://studio.lokeyink.com/)） + **[Enkard](https://github.com/Kianuni/Enkard)**（Secure Enclave 离线卡包）
+- **纯端侧日常输入与隐私套件**：**[Lokey](https://lokeyink.com/)**（1:1 原生手感 · 全拼一笔滑行 / 原生双行九宫格 / 四大双拼物理零联网输入法） + **[Lovox](https://lovoxapp.com/)**（iPhone 独立纯端侧离线语音输入与文字整理） + **[lokey-frost-pack](https://github.com/Kianuni/lokey-frost-pack)**（55.4 万词白霜 + 万象离线语法 `.lokeypack` 与[词库合包工坊](https://studio.lokeyink.com/)） + **[Cutlo](https://github.com/Kianuni/Cutlo)**（macOS 物理零联网防 AI 还原截图与敏感信息自动脱敏） + **[Enkard](https://github.com/Kianuni/Enkard)**（Secure Enclave 离线卡包）
 - **安全侧载与日常进阶**：安装第三方 `.ipa` 前先用 `WQGuard` 静态验毒 → 搭配 `Camlo` 定制动态锁屏 → 用 `Erosion-CN` APFS 暂存舱安全换签
 
 ---
